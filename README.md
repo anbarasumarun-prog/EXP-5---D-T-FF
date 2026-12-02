@@ -15,6 +15,9 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+
+
+
 module dff (
     input  wire clk,   // clock
     input  wire rst,   // asynchronous active-high reset
@@ -44,6 +47,8 @@ module tff (
             Q <= Q;
     end
 endmodule
+
+
 ## Testbench Program
 module tb5;
     reg  clk, rst, D, T;
@@ -156,7 +161,15 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+
+
+
+
 <img width="780" height="177" alt="image" src="https://github.com/user-attachments/assets/69fe88b7-f61b-40f1-9606-be2eacd86947" />
+
+
+
+
 <img width="780" height="198" alt="image" src="https://github.com/user-attachments/assets/d1226de0-f293-4ba9-a23e-0cbc9a0352dd" />
 
 
